@@ -1,6 +1,4 @@
 ---
-version: "2.1"
-
 services:
   bazarr:
     image: ghcr.io/linuxserver/bazarr

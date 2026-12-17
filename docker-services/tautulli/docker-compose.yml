@@ -1,5 +1,4 @@
 ---
-version: '3'
 services:
   tautulli:
     image: tautulli/tautulli

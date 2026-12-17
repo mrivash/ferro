@@ -1,12 +1,10 @@
 ---
-version: "2.1"
-
 services:
   wireguard:
     image: weejewel/wg-easy
     container_name: wireguard
     environment:
-      WG_HOST: {{HOST_URL}}
+      WG_HOST: {{HOST_PLAIN_URL}}
       PASSWORD: {{WEB_UI_PASSWORD}}
       WG_DEFAULT_DNS: {{LOCALHOST_IP}}
     volumes:

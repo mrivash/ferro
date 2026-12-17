@@ -1,6 +1,4 @@
 ---
-version: "2.1"
-
 services:
   overseerr:
     image: ghcr.io/linuxserver/overseerr
