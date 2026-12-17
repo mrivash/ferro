@@ -1,16 +1,16 @@
 ---
 services:
-  overseerr:
-    image: ghcr.io/linuxserver/overseerr
-    container_name: overseerr
+  seerr:
+    image: ghcr.io/seerr-team/seerr:latest
+    container_name: seerr
+    init: true
     environment:
-      - PUID=1000
-      - PGID=1000
       - TZ=Europe/Madrid
+      - LOG_LEVEL=info
     ports:
       - 5055:5055
     volumes:
-      - ./config:/config
+      - ./config:/app/config
     restart: unless-stopped
 
 networks:
